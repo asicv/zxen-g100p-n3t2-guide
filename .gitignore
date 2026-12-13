@@ -1,0 +1,18 @@
+# Ignore personal modem configs, backups, keys, and build artifacts
+config*.bin
+*.xml
+paramtag
+*paramtag*
+*.bak
+decrypted_stream.bin
+first_plain.bin
+
+# Python / PyInstaller
+__pycache__/
+*.py[cod]
+*.spec
+build/
+dist/
+.venv/
+venv/
+*.egg-info/
